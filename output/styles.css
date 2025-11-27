@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.frame {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+.shop-co {
+    font-family: 'Integral CF', sans-serif;
+    font-weight: bold;
+    font-size: 32px;
+    line-height: 0;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.dropdown {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+}
+
+.dropdown-icon {
+    width: 16px;
+    height: 16px;
+}
+
+.dropdown-icon img {
+    width: 100%;
+    height: 100%;
+}
+
+.nav-links p {
+    font-family: 'Satoshi', sans-serif;
+    font-size: 16px;
+    line-height: normal;
+}
+
+.search-bar {
+    background-color: #f0f0f0;
+    display: flex;
+    flex: 1;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 12px 16px;
+    border-radius: 62px;
+}
+
+.search-icon {
+    width: 24px;
+    height: 24px;
+}
+
+.search-icon img {
+    width: 100%;
+    height: 100%;
+}
+
+.search-text {
+    font-family: 'Satoshi', sans-serif;
+    font-size: 16px;
+    color: rgba(0, 0, 0, 0.4);
+}
+
+.user-actions {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+}
+
+.cart-icon,
+.user-icon {
+    width: 24px;
+    height: 24px;
+}
+
+.cart-icon img,
+.user-icon img {
+    width: 100%;
+    height: 100%;
+}
